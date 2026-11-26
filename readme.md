@@ -6,7 +6,7 @@ Created date:
 Updated by: Srikar Gupta
 Updated date: 2026-11-26
 Change log:
-  2026-11-26  Srikar Gupta  Voice RAG Assistant and Video RAG Search featured; experience,
+  2026-11-26  Srikar Gupta  Voice RAG Assistant featured; experience,
                             skills and awards aligned with the current resume; languages added.
 -->
 
@@ -31,16 +31,6 @@ Ask a question out loud about a set of documents and hear a cited answer, or an 
 - **Engineering:** FastAPI, 259 unit tests at 95 percent coverage plus functional tests with the real models and end-to-end tests with Ollama, and a GitHub Actions gate that fails the build when Recall@5 drops.
 
 `Python` `FastAPI` `WebSocket` `faster-whisper` `FAISS` `BM25` `LlamaIndex` `Ollama` `Piper` `pytest` `GitHub Actions`
-
-### Video RAG Search
-
-Ask questions about hours of video and get answers with timestamps and clips. (Repository being prepared for publication.)
-
-- Turned raw video into searchable scene records with faster-whisper, YOLO11 tracking, grounded captions and OCR, indexed in Qdrant for hybrid search (BGE dense, BM25 sparse and SigLIP image vectors fused with RRF) with a cross-encoder re-ranker and a LoRA-tuned variant.
-- A LangGraph agent routes each question to semantic retrieval, SQL counting over detected events, or a visual re-check, and answers only from evidence.
-- FastAPI gateway with JWT auth, rate limits and a semantic cache; Docker and Kubernetes; PII redaction at write time; Prometheus and Grafana; 116 unit tests and a CI gate on Recall@5.
-
-`Python` `Qdrant` `LangGraph` `FastAPI` `YOLO11` `SigLIP` `Docker` `Kubernetes` `Prometheus`
 
 ---
 
